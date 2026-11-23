@@ -1,0 +1,16 @@
+# @package _global_
+# Train TwinTilt on PickScore with MiniMax-H3-Image, on the PickScore prompts.
+# The reward is the shared pickscore, as our h3_hpsv3 and h3_qwen_judge tasks use the
+# shared rewards, so that the four algorithms compare. The model, the algorithm, and
+# the trainer follow our h3_hpsv3 task.
+# Launch with: EXP=h3_pickscore bash scripts/reproduce/twintilt_train.sh
+exp_info: twintilt_h3_pickscore  # experiment name
+
+trainer:
+  # Each rank holds one whole prompt group, so the groups are the GPUs: 128 groups fill
+  # the 128 GPUs of this machine, as the AWM and DiffusionART H3 tasks do. The
+  # h3_hpsv3 task of TwinTilt uses 48 groups on 48 GPUs.
+  groups_per_epoch: 128  # prompts sampled per epoch
+  epochs: 100  # training epochs; 100 steps, as our h3_hpsv3 task trains
+  # The run saves 11 checkpoints, at epochs 0, 10, ..., 100.
+  save_ckpt_every_n_epochs: 10  # save every N epochs, plus the initial weights at epoch 0

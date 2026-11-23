@@ -1,0 +1,79 @@
+[
+  {
+    "epoch": 0,
+    "step": 0,
+    "total_step": 0,
+    "ckpt": "logs/awm_h3_qwen_judge-20261118_083429/checkpoints/epoch_0-step_0-total_step_0",
+    "qwen_judge": 0.7271735844624345
+  },
+  {
+    "epoch": 10,
+    "step": 0,
+    "total_step": 10,
+    "ckpt": "logs/awm_h3_qwen_judge-20261118_083429/checkpoints/epoch_10-step_0-total_step_10",
+    "qwen_judge": 0.717221957403126
+  },
+  {
+    "epoch": 20,
+    "step": 0,
+    "total_step": 20,
+    "ckpt": "logs/awm_h3_qwen_judge-20261118_083429/checkpoints/epoch_20-step_0-total_step_20",
+    "qwen_judge": 0.749694394286962
+  },
+  {
+    "epoch": 30,
+    "step": 0,
+    "total_step": 30,
+    "ckpt": "logs/awm_h3_qwen_judge-20261118_083429/checkpoints/epoch_30-step_0-total_step_30",
+    "qwen_judge": 0.7557345579925823
+  },
+  {
+    "epoch": 40,
+    "step": 0,
+    "total_step": 40,
+    "ckpt": "logs/awm_h3_qwen_judge-20261118_083429/checkpoints/epoch_40-step_0-total_step_40",
+    "qwen_judge": 0.7642057112343537
+  },
+  {
+    "epoch": 50,
+    "step": 0,
+    "total_step": 50,
+    "ckpt": "logs/awm_h3_qwen_judge-20261118_083429/checkpoints/epoch_50-step_0-total_step_50",
+    "qwen_judge": 0.7722178532176258
+  },
+  {
+    "epoch": 60,
+    "step": 0,
+    "total_step": 60,
+    "ckpt": "logs/awm_h3_qwen_judge-20261118_083429/checkpoints/epoch_60-step_0-total_step_60",
+    "qwen_judge": 0.7734250110715948
+  },
+  {
+    "epoch": 70,
+    "step": 0,
+    "total_step": 70,
+    "ckpt": "logs/awm_h3_qwen_judge-20261118_083429/checkpoints/epoch_70-step_0-total_step_70",
+    "qwen_judge": 0.769144714416143
+  },
+  {
+    "epoch": 80,
+    "step": 0,
+    "total_step": 80,
+    "ckpt": "logs/awm_h3_qwen_judge-20261118_083429/checkpoints/epoch_80-step_0-total_step_80",
+    "qwen_judge": 0.7684442956506246
+  },
+  {
+    "epoch": 90,
+    "step": 0,
+    "total_step": 90,
+    "ckpt": "logs/awm_h3_qwen_judge-20261118_083429/checkpoints/epoch_90-step_0-total_step_90",
+    "qwen_judge": 0.7742305655947348
+  },
+  {
+    "epoch": 100,
+    "step": 0,
+    "total_step": 100,
+    "ckpt": "logs/awm_h3_qwen_judge-20261118_083429/checkpoints/epoch_100-step_0-total_step_100",
+    "qwen_judge": 0.77682610593547
+  }
+]

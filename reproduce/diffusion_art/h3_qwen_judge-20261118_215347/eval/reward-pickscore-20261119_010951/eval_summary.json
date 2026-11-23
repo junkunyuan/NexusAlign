@@ -1,0 +1,79 @@
+[
+  {
+    "epoch": 0,
+    "step": 0,
+    "total_step": 0,
+    "ckpt": "logs/diffusion_art_h3_qwen_judge-20261118_215347/checkpoints/epoch_0-step_0-total_step_0",
+    "pickscore": 20.855533053167164
+  },
+  {
+    "epoch": 10,
+    "step": 0,
+    "total_step": 20,
+    "ckpt": "logs/diffusion_art_h3_qwen_judge-20261118_215347/checkpoints/epoch_10-step_0-total_step_20",
+    "pickscore": 21.762663296423852
+  },
+  {
+    "epoch": 20,
+    "step": 0,
+    "total_step": 40,
+    "ckpt": "logs/diffusion_art_h3_qwen_judge-20261118_215347/checkpoints/epoch_20-step_0-total_step_40",
+    "pickscore": 21.873624966479838
+  },
+  {
+    "epoch": 30,
+    "step": 0,
+    "total_step": 60,
+    "ckpt": "logs/diffusion_art_h3_qwen_judge-20261118_215347/checkpoints/epoch_30-step_0-total_step_60",
+    "pickscore": 21.845295031089336
+  },
+  {
+    "epoch": 40,
+    "step": 0,
+    "total_step": 80,
+    "ckpt": "logs/diffusion_art_h3_qwen_judge-20261118_215347/checkpoints/epoch_40-step_0-total_step_80",
+    "pickscore": 21.873213989660144
+  },
+  {
+    "epoch": 50,
+    "step": 0,
+    "total_step": 100,
+    "ckpt": "logs/diffusion_art_h3_qwen_judge-20261118_215347/checkpoints/epoch_50-step_0-total_step_100",
+    "pickscore": 21.85189370904118
+  },
+  {
+    "epoch": 60,
+    "step": 0,
+    "total_step": 120,
+    "ckpt": "logs/diffusion_art_h3_qwen_judge-20261118_215347/checkpoints/epoch_60-step_0-total_step_120",
+    "pickscore": 21.77264043968171
+  },
+  {
+    "epoch": 70,
+    "step": 0,
+    "total_step": 140,
+    "ckpt": "logs/diffusion_art_h3_qwen_judge-20261118_215347/checkpoints/epoch_70-step_0-total_step_140",
+    "pickscore": 21.815293091349304
+  },
+  {
+    "epoch": 80,
+    "step": 0,
+    "total_step": 160,
+    "ckpt": "logs/diffusion_art_h3_qwen_judge-20261118_215347/checkpoints/epoch_80-step_0-total_step_160",
+    "pickscore": 21.82816863199696
+  },
+  {
+    "epoch": 90,
+    "step": 0,
+    "total_step": 180,
+    "ckpt": "logs/diffusion_art_h3_qwen_judge-20261118_215347/checkpoints/epoch_90-step_0-total_step_180",
+    "pickscore": 21.774171406403184
+  },
+  {
+    "epoch": 100,
+    "step": 0,
+    "total_step": 200,
+    "ckpt": "logs/diffusion_art_h3_qwen_judge-20261118_215347/checkpoints/epoch_100-step_0-total_step_200",
+    "pickscore": 21.83971191290766
+  }
+]

@@ -3,8 +3,8 @@
 # TwinTilt Training.
 # ================================================================================
 # The tasks follow the TwinTilt code: pickscore, geneval, ocr,
-# multi_reward_geneval_clip30 (multi_reward here), and h3_hpsv3 and h3_qwen_judge
-# on MiniMax-H3-Image.
+# multi_reward_geneval_clip30 (multi_reward here), and h3_hpsv3, h3_qwen_judge and
+# h3_pickscore on MiniMax-H3-Image.
 # Usage:
 #     EXP=pickscore bash scripts/reproduce/twintilt_train.sh (on every node)
 # ================================================================================
@@ -14,7 +14,7 @@ set -e
 # Prepare the experiment.
 # --------------------------------------------------------------------------------
 EXP=${EXP:-pickscore}  # pickscore, geneval, ocr, multi_reward, qwen_judge,
-                      # h3_hpsv3, h3_qwen_judge
+                      # h3_hpsv3, h3_qwen_judge, h3_pickscore
 echo "🚀 twintilt training: EXP=${EXP}"
 
 # --------------------------------------------------------------------------------
@@ -124,6 +124,18 @@ case "$EXP" in
     ALGORITHM=twintilt_minimax_h3_image
     TRAINER=twintilt_minimax_h3_image
     SERVERS=(qwen_judge)
+    source scripts/tools/h3_overlay.sh
+    ;;
+  h3_pickscore)
+    # The PickScore task of h3_hpsv3: the reward runs in every rank, so it needs no
+    # server. It is the shared pickscore, not twintilt_pickscore.
+    prepare MiniMaxAI/MiniMax-H3-Image
+    prepare_pickscore
+    DATA=pickscore
+    REWARD=pickscore
+    MODEL=minimax_h3_image
+    ALGORITHM=twintilt_minimax_h3_image
+    TRAINER=twintilt_minimax_h3_image
     source scripts/tools/h3_overlay.sh
     ;;
   *) echo "❌ Unknown EXP: ${EXP}"; exit 1 ;;

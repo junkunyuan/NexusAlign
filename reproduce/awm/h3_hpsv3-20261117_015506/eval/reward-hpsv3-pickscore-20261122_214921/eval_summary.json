@@ -1,0 +1,79 @@
+[
+  {
+    "epoch": 0,
+    "step": 0,
+    "total_step": 0,
+    "ckpt": "logs/awm_h3_hpsv3-20261117_015506/checkpoints/epoch_0-step_0-total_step_0",
+    "hpsv3": 7.128403828832234
+  },
+  {
+    "epoch": 10,
+    "step": 0,
+    "total_step": 10,
+    "ckpt": "logs/awm_h3_hpsv3-20261117_015506/checkpoints/epoch_10-step_0-total_step_10",
+    "hpsv3": 7.302609362261137
+  },
+  {
+    "epoch": 20,
+    "step": 0,
+    "total_step": 20,
+    "ckpt": "logs/awm_h3_hpsv3-20261117_015506/checkpoints/epoch_20-step_0-total_step_20",
+    "hpsv3": 9.11096299131168
+  },
+  {
+    "epoch": 30,
+    "step": 0,
+    "total_step": 30,
+    "ckpt": "logs/awm_h3_hpsv3-20261117_015506/checkpoints/epoch_30-step_0-total_step_30",
+    "hpsv3": 9.53410341052222
+  },
+  {
+    "epoch": 40,
+    "step": 0,
+    "total_step": 40,
+    "ckpt": "logs/awm_h3_hpsv3-20261117_015506/checkpoints/epoch_40-step_0-total_step_40",
+    "hpsv3": 9.806506712426199
+  },
+  {
+    "epoch": 50,
+    "step": 0,
+    "total_step": 50,
+    "ckpt": "logs/awm_h3_hpsv3-20261117_015506/checkpoints/epoch_50-step_0-total_step_50",
+    "hpsv3": 9.919187542283908
+  },
+  {
+    "epoch": 60,
+    "step": 0,
+    "total_step": 60,
+    "ckpt": "logs/awm_h3_hpsv3-20261117_015506/checkpoints/epoch_60-step_0-total_step_60",
+    "hpsv3": 9.961456224293215
+  },
+  {
+    "epoch": 70,
+    "step": 0,
+    "total_step": 70,
+    "ckpt": "logs/awm_h3_hpsv3-20261117_015506/checkpoints/epoch_70-step_0-total_step_70",
+    "hpsv3": 10.035196901822928
+  },
+  {
+    "epoch": 80,
+    "step": 0,
+    "total_step": 80,
+    "ckpt": "logs/awm_h3_hpsv3-20261117_015506/checkpoints/epoch_80-step_0-total_step_80",
+    "hpsv3": 10.009288272383856
+  },
+  {
+    "epoch": 90,
+    "step": 0,
+    "total_step": 90,
+    "ckpt": "logs/awm_h3_hpsv3-20261117_015506/checkpoints/epoch_90-step_0-total_step_90",
+    "hpsv3": 9.860790719627403
+  },
+  {
+    "epoch": 100,
+    "step": 0,
+    "total_step": 100,
+    "ckpt": "logs/awm_h3_hpsv3-20261117_015506/checkpoints/epoch_100-step_0-total_step_100",
+    "hpsv3": 9.940595084131928
+  }
+]

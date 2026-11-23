@@ -1,0 +1,6 @@
+# @package _global_
+# Train AWM on PickScore with MiniMax-H3-Image, on the PickScore prompts.
+# The args follow our h3_hpsv3 task of AWM: 128 groups of 24 images,
+# the native six-step PDD sampler at 768 pixels, and no CFG.
+# Launch with: EXP=h3_pickscore bash scripts/reproduce/awm_train.sh
+exp_info: awm_h3_pickscore  # experiment name

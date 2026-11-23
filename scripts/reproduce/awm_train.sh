@@ -10,7 +10,8 @@ set -e
 # --------------------------------------------------------------------------------
 # Prepare the experiment.
 # --------------------------------------------------------------------------------
-EXP=${EXP:-pickscore}  # geneval, ocr, pickscore, multi_reward, qwen_judge, h3_hpsv3
+EXP=${EXP:-pickscore}  # geneval, ocr, pickscore, multi_reward, qwen_judge, h3_hpsv3,
+                       # h3_qwen_judge, h3_pickscore
 echo "🚀 awm training: EXP=${EXP}"
 
 # --------------------------------------------------------------------------------
@@ -106,6 +107,29 @@ case "$EXP" in
     ALGORITHM=awm_minimax_h3_image
     TRAINER=awm_minimax_h3_image
     SERVERS=(hpsv3)
+    source scripts/tools/h3_overlay.sh
+    ;;
+  h3_qwen_judge)
+    # One judge per node, across its GPUs: 27.8 B parameters do not fit per rank.
+    prepare MiniMaxAI/MiniMax-H3-Image
+    prepare Qwen/Qwen3.8-27B
+    DATA=pickscore
+    REWARD=qwen_judge
+    MODEL=minimax_h3_image
+    ALGORITHM=awm_minimax_h3_image
+    TRAINER=awm_minimax_h3_image
+    SERVERS=(qwen_judge)
+    source scripts/tools/h3_overlay.sh
+    ;;
+  h3_pickscore)
+    # PickScore runs in every rank, so it needs no server.
+    prepare MiniMaxAI/MiniMax-H3-Image
+    prepare_pickscore
+    DATA=pickscore
+    REWARD=pickscore
+    MODEL=minimax_h3_image
+    ALGORITHM=awm_minimax_h3_image
+    TRAINER=awm_minimax_h3_image
     source scripts/tools/h3_overlay.sh
     ;;
   *) echo "❌ Unknown EXP: ${EXP}"; exit 1 ;;

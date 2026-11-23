@@ -1,0 +1,90 @@
+[
+  {
+    "epoch": 0,
+    "step": 0,
+    "total_step": 0,
+    "ckpt": "logs/twintilt_h3_pickscore-20261122_214047/checkpoints/epoch_0-step_0-total_step_0",
+    "qwen_judge": 0.7271643284111633,
+    "pickscore": 20.85548218898475
+  },
+  {
+    "epoch": 10,
+    "step": 0,
+    "total_step": 10,
+    "ckpt": "logs/twintilt_h3_pickscore-20261122_214047/checkpoints/epoch_10-step_0-total_step_10",
+    "qwen_judge": 0.7619340486544388,
+    "pickscore": 22.5183756230399
+  },
+  {
+    "epoch": 20,
+    "step": 0,
+    "total_step": 20,
+    "ckpt": "logs/twintilt_h3_pickscore-20261122_214047/checkpoints/epoch_20-step_0-total_step_20",
+    "qwen_judge": 0.7910587229698649,
+    "pickscore": 22.893225701525807
+  },
+  {
+    "epoch": 30,
+    "step": 0,
+    "total_step": 30,
+    "ckpt": "logs/twintilt_h3_pickscore-20261122_214047/checkpoints/epoch_30-step_0-total_step_30",
+    "qwen_judge": 0.798711918688241,
+    "pickscore": 23.083894775249064
+  },
+  {
+    "epoch": 40,
+    "step": 0,
+    "total_step": 40,
+    "ckpt": "logs/twintilt_h3_pickscore-20261122_214047/checkpoints/epoch_40-step_0-total_step_40",
+    "qwen_judge": 0.801160420076485,
+    "pickscore": 23.208510204218328
+  },
+  {
+    "epoch": 50,
+    "step": 0,
+    "total_step": 50,
+    "ckpt": "logs/twintilt_h3_pickscore-20261122_214047/checkpoints/epoch_50-step_0-total_step_50",
+    "qwen_judge": 0.7993432621769898,
+    "pickscore": 23.320527902804315
+  },
+  {
+    "epoch": 60,
+    "step": 0,
+    "total_step": 60,
+    "ckpt": "logs/twintilt_h3_pickscore-20261122_214047/checkpoints/epoch_60-step_0-total_step_60",
+    "qwen_judge": 0.7964800736717734,
+    "pickscore": 23.35684626363218
+  },
+  {
+    "epoch": 70,
+    "step": 0,
+    "total_step": 70,
+    "ckpt": "logs/twintilt_h3_pickscore-20261122_214047/checkpoints/epoch_70-step_0-total_step_70",
+    "qwen_judge": 0.7929691896424629,
+    "pickscore": 23.40186198055744
+  },
+  {
+    "epoch": 80,
+    "step": 0,
+    "total_step": 80,
+    "ckpt": "logs/twintilt_h3_pickscore-20261122_214047/checkpoints/epoch_80-step_0-total_step_80",
+    "qwen_judge": 0.7976668536921352,
+    "pickscore": 23.448284634388983
+  },
+  {
+    "epoch": 90,
+    "step": 0,
+    "total_step": 90,
+    "ckpt": "logs/twintilt_h3_pickscore-20261122_214047/checkpoints/epoch_90-step_0-total_step_90",
+    "qwen_judge": 0.7965792997856624,
+    "pickscore": 23.462779754772782
+  },
+  {
+    "epoch": 100,
+    "step": 0,
+    "total_step": 100,
+    "ckpt": "logs/twintilt_h3_pickscore-20261122_214047/checkpoints/epoch_100-step_0-total_step_100",
+    "qwen_judge": 0.7969146092618757,
+    "pickscore": 23.49967341311276
+  }
+]

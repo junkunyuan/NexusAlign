@@ -1,0 +1,15 @@
+# @package _global_
+# Train DiffusionART on PickScore with MiniMax-H3-Image, on the PickScore prompts.
+# The args follow our h3_qwen_judge task of DiffusionART: 128 groups of 24 images,
+# the native six-step PDD sampler at 768 pixels, and no CFG.
+# Launch with: EXP=h3_pickscore bash scripts/reproduce/diffusion_art_train.sh
+exp_info: diffusion_art_h3_pickscore  # experiment name
+
+model:
+  ema_enabled: false  # if true, keep an EMA shadow of the LoRA weights
+
+trainer:
+  # The two updates of each epoch give 200 steps, as our h3_qwen_judge run.
+  epochs: 100  # training epochs
+  # The run saves 11 checkpoints, at epochs 0, 10, ..., 100.
+  save_ckpt_every_n_epochs: 10  # save every N epochs, plus the initial weights at epoch 0

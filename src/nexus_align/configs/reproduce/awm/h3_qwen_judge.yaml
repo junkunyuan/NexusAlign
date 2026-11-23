@@ -1,0 +1,11 @@
+# @package _global_
+# Train AWM on the holistic score of the Qwen judge with
+# MiniMax-H3-Image, on the PickScore prompts.
+# The args follow our h3_hpsv3 task of AWM: 128 groups of 24 images,
+# the native six-step PDD sampler at 768 pixels, and no CFG.
+# Launch with: EXP=h3_qwen_judge bash scripts/reproduce/awm_train.sh
+exp_info: awm_h3_qwen_judge  # experiment name
+
+reward:
+  # A group of 768-pixel images needs tens of GB in the judge, as HPSv3 does.
+  batch_size: 4  # images per request
